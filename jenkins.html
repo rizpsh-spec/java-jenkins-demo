@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Simple Page</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 40px; }
+    .card { padding: 20px; border: 1px solid #ddd; border-radius: 12px; max-width: 520px; }
+    button { padding: 10px 14px; border: 0; border-radius: 10px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Hello, Jenkins 👋</h1>
+    <p>This is a simple HTML page stored in GitHub and pulled by Jenkins.</p>
+    <button onclick="sayHi()">Click me</button>
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function sayHi() {
+      document.getElementById("msg").textContent = "Button clicked! ✅";
+    }
+  </script>
+</body>
+</html>
